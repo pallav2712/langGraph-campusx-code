@@ -34,4 +34,5 @@ if user_input:
         {"role": "assistant", "content": ai_message}
     )
     with st.chat_message("assistant"):
-        st.text(ai_message)
+        st.markdown(ai_message)
+        
